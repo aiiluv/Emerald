@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c3uc6l6b1uv8g"]
+
+[ext_resource type="PackedScene" uid="uid://dmr0fcamx7t56" path="res://addons/virtual_joystick/virtual_joystick_scene.tscn" id="1_agw45"]
+[ext_resource type="Script" uid="uid://dso7a44wkx2lf" path="res://scripts/virtual_controls.gd" id="1_nprh1"]
+
+[node name="VirtualControls" type="CanvasLayer" unique_id=1001595819]
+script = ExtResource("1_nprh1")
+
+[node name="Virtual Joystick" parent="." unique_id=1871718551 instance=ExtResource("1_agw45")]
+
+[node name="BtnInteract" type="Button" parent="." unique_id=1975690964]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -179.0
+offset_top = -50.0
+grow_horizontal = 0
+grow_vertical = 0
+text = "Interract"

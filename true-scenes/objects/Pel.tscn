@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://0c835nuwnteg"]
+
+[ext_resource type="Texture2D" uid="uid://dgsfpcjxwyti2" path="res://assets/game item paper/mop paper.png" id="1_mpv05"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_iges6"]
+radius = 47.0
+height = 560.0
+
+[node name="Pel" type="Area2D" unique_id=1011079100]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=858422848]
+texture = ExtResource("1_mpv05")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1563434042]
+shape = SubResource("CapsuleShape2D_iges6")

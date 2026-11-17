@@ -1,6 +1,22 @@
 [gd_scene format=3 uid="uid://bki1dl1buxg75"]
 
+[ext_resource type="Texture2D" uid="uid://d0svcx25whow6" path="res://assets/bg/paper Bg.png" id="1_0idcd"]
+[ext_resource type="Script" uid="uid://b0e6r0lionkny" path="res://scripts/cuci_piring.gd" id="1_ybpps"]
+[ext_resource type="Texture2D" uid="uid://cxndb2rpx8beq" path="res://assets/game item paper/wastafel paper.png" id="2_cn8ug"]
+[ext_resource type="Texture2D" uid="uid://bm41vkgsyyhbp" path="res://assets/game item paper/plate paper.png" id="3_vmn1i"]
+[ext_resource type="Script" uid="uid://bfk33fe8h1ihw" path="res://scripts/piring.gd" id="3_ybpps"]
+[ext_resource type="Script" uid="uid://b1yigxro1skik" path="res://scripts/back_dapur_btn.gd" id="4_3o4qb"]
+[ext_resource type="Texture2D" uid="uid://136x11a4vswj" path="res://assets/game item paper/spoon fork paper.png" id="4_du8f7"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="4_ybpps"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3o4qb"]
+size = Vector2(343, 202)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_oiqlv"]
+radius = 128.07127
+
 [node name="CuciPiring" type="Node2D" unique_id=860187977]
+script = ExtResource("1_ybpps")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=869536380]
 
@@ -10,3 +26,65 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = ExtResource("1_0idcd")
+
+[node name="Wastafel" type="Area2D" parent="CanvasLayer" unique_id=1761993266]
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/Wastafel" unique_id=1862292683]
+position = Vector2(563, 318)
+texture = ExtResource("2_cn8ug")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Wastafel" unique_id=1873435006]
+position = Vector2(559.5, 315)
+shape = SubResource("RectangleShape2D_3o4qb")
+
+[node name="BackDapurBtn" type="Button" parent="CanvasLayer/Wastafel" unique_id=1184219913]
+offset_left = 898.0
+offset_top = 21.0
+offset_right = 1082.0
+offset_bottom = 71.0
+text = "Kembali"
+script = ExtResource("4_3o4qb")
+
+[node name="Piring" type="Area2D" parent="CanvasLayer" unique_id=988108313]
+position = Vector2(951, 221)
+scale = Vector2(0.6, 0.6)
+script = ExtResource("3_ybpps")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/Piring" unique_id=50083612]
+position = Vector2(1.333252, -16.5)
+texture = ExtResource("3_vmn1i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Piring" unique_id=935506223]
+position = Vector2(-2.166748, -19.5)
+shape = SubResource("CircleShape2D_oiqlv")
+
+[node name="Piring2" type="Area2D" parent="CanvasLayer" unique_id=1897543748]
+position = Vector2(190, 390)
+scale = Vector2(0.6, 0.6)
+script = ExtResource("3_ybpps")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/Piring2" unique_id=1187448578]
+position = Vector2(-2, -19.833282)
+texture = ExtResource("3_vmn1i")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/Piring2" unique_id=71392313]
+position = Vector2(-5.5, -22.833282)
+shape = SubResource("CircleShape2D_oiqlv")
+
+[node name="sendok" type="Area2D" parent="CanvasLayer" unique_id=903682355]
+position = Vector2(924, 497.00003)
+scale = Vector2(0.6, 0.6)
+script = ExtResource("3_ybpps")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/sendok" unique_id=531332761]
+position = Vector2(8, 3.0517578e-05)
+texture = ExtResource("4_du8f7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/sendok" unique_id=1530473153]
+position = Vector2(4.5, -2.9999695)
+shape = SubResource("CircleShape2D_oiqlv")
+
+[node name="TaskHud" parent="." unique_id=1690497416 instance=ExtResource("4_ybpps")]
+
+[connection signal="pressed" from="CanvasLayer/Wastafel/BackDapurBtn" to="CanvasLayer/Wastafel/BackDapurBtn" method="_on_pressed"]

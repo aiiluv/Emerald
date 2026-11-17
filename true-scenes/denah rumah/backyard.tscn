@@ -2,6 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://crbrcg63wgl7v" path="res://assets/bg/tree paper fence.png" id="1_5igj0"]
 [ext_resource type="Texture2D" uid="uid://diuboptdr04s3" path="res://assets/bg/tree paper.png" id="2_8uo76"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="3_8uo76"]
+[ext_resource type="Script" uid="uid://dphh1wstwp5a7" path="res://scripts/btbkembali.gd" id="4_mel0h"]
 
 [node name="Backyard" type="Node2D" unique_id=123643562]
 
@@ -25,3 +27,15 @@ texture = ExtResource("1_5igj0")
 position = Vector2(242, 314)
 scale = Vector2(0.8708708, 0.84776914)
 texture = ExtResource("2_8uo76")
+
+[node name="TaskHud" parent="CanvasLayer" unique_id=1690497416 instance=ExtResource("3_8uo76")]
+
+[node name="Btbkembali" type="Button" parent="CanvasLayer" unique_id=1581506153]
+offset_left = 551.0
+offset_top = 565.0
+offset_right = 655.0
+offset_bottom = 618.0
+text = "kembali"
+script = ExtResource("4_mel0h")
+
+[connection signal="pressed" from="CanvasLayer/Btbkembali" to="CanvasLayer/Btbkembali" method="_on_pressed"]

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dfgfs26b4wgbj"]
+
+[ext_resource type="Script" uid="uid://du6ufrtww0mc1" path="res://scripts/interractable_item.gd" id="1_htv1x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6rf0m"]
+size = Vector2(270, 206)
+
+[node name="InterractableItem" type="Area2D" unique_id=424399781]
+script = ExtResource("1_htv1x")
+action_type = "bersihkan"
+room_id = "ke_cuci_piring"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=258464935]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1102228856]
+position = Vector2(-1, -1)
+shape = SubResource("RectangleShape2D_6rf0m")

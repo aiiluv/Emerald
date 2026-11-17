@@ -3,8 +3,11 @@
 [ext_resource type="Script" uid="uid://dkreh5lfj126" path="res://scripts/main_menu.gd" id="1_i3p80"]
 [ext_resource type="Texture2D" uid="uid://d0svcx25whow6" path="res://assets/bg/paper Bg.png" id="2_52d7w"]
 [ext_resource type="Texture2D" uid="uid://dw44meac5dyfr" path="res://assets/bg/house paper.png" id="3_lr3y0"]
+[ext_resource type="Script" uid="uid://36egqfrcbeep" path="res://scripts/btn_load.gd" id="4_dmg8d"]
 [ext_resource type="Texture2D" uid="uid://diuboptdr04s3" path="res://assets/bg/tree paper.png" id="4_qlvl6"]
 [ext_resource type="Texture2D" uid="uid://dnltraq3xdhxp" path="res://assets/btn/Emerald.png" id="5_dmg8d"]
+[ext_resource type="Script" uid="uid://cl6l8k5uip6at" path="res://scripts/btn_info.gd" id="6_lh3ng"]
+[ext_resource type="Script" uid="uid://bnb0sn0jvl2ca" path="res://scripts/btn_play.gd" id="8_7bs8w"]
 
 [node name="Main menu" type="Control" unique_id=1851365339]
 layout_mode = 3
@@ -26,34 +29,38 @@ grow_vertical = 2
 texture = ExtResource("2_52d7w")
 
 [node name="btnLoad" type="Button" parent="CanvasLayer" unique_id=1123695564]
-offset_left = 268.0
-offset_top = 81.0
-offset_right = 1274.0
-offset_bottom = 725.0
+offset_left = 335.0
+offset_top = 88.99999
+offset_right = 1341.0
+offset_bottom = 733.0
+scale = Vector2(0.7, 0.7)
 icon = ExtResource("3_lr3y0")
 flat = true
+script = ExtResource("4_dmg8d")
 
 [node name="btnInfo" type="Button" parent="CanvasLayer" unique_id=1054018006]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
 offset_left = -103.0
-offset_top = -375.0
+offset_top = -357.0
 offset_right = 606.0
-offset_bottom = 395.0
+offset_bottom = 413.0
 grow_vertical = 2
 scale = Vector2(0.9, 0.9)
 icon = ExtResource("4_qlvl6")
 flat = true
+script = ExtResource("6_lh3ng")
 
 [node name="btnPlay" type="Button" parent="CanvasLayer" unique_id=1992195358]
-offset_left = 88.0
-offset_top = 105.0
-offset_right = 702.0
-offset_bottom = 391.0
+offset_left = 166.0
+offset_top = 137.0
+offset_right = 780.0
+offset_bottom = 423.0
 scale = Vector2(0.8, 0.8)
 icon = ExtResource("5_dmg8d")
 flat = true
+script = ExtResource("8_7bs8w")
 
 [connection signal="pressed" from="CanvasLayer/btnLoad" to="." method="_on_btn_load_pressed"]
 [connection signal="pressed" from="CanvasLayer/btnInfo" to="." method="_on_btn_info_pressed"]

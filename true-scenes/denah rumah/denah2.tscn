@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://bpvew3y63f7wj"]
+
+[ext_resource type="Texture2D" uid="uid://d0svcx25whow6" path="res://assets/bg/paper Bg.png" id="1_8bvms"]
+[ext_resource type="Script" uid="uid://bb7ridvswfhp1" path="res://scripts/denah_2.gd" id="1_sjx1d"]
+[ext_resource type="Texture2D" uid="uid://cru0d8v46kdhq" path="res://assets/bg/door paper.png" id="2_4d3xr"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="3_nuntu"]
+
+[node name="Denah2" type="Control" unique_id=1563764892]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sjx1d")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=568111928]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1677987772]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_8bvms")
+
+[node name="TaskHud" parent="CanvasLayer" unique_id=1690497416 instance=ExtResource("3_nuntu")]
+
+[node name="ToiletBtn" type="Button" parent="CanvasLayer" unique_id=1828991255]
+offset_left = 767.0
+offset_top = 114.0
+offset_right = 1147.0
+offset_bottom = 691.0
+icon = ExtResource("2_4d3xr")
+flat = true
+
+[node name="DapurBtn" type="Button" parent="CanvasLayer" unique_id=1132768276]
+offset_left = 6.0
+offset_top = 127.0
+offset_right = 386.0
+offset_bottom = 704.0
+icon = ExtResource("2_4d3xr")
+flat = true
+
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=1468916787]
+offset_left = 920.0
+offset_top = 100.0
+offset_right = 1001.0
+offset_bottom = 169.0
+theme_override_colors/font_color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+theme_override_font_sizes/font_size = 30
+text = "Toilet"
+
+[node name="Label4" type="Label" parent="CanvasLayer" unique_id=2013907335]
+offset_left = 144.0
+offset_top = 92.0
+offset_right = 225.0
+offset_bottom = 161.0
+theme_override_colors/font_color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+theme_override_font_sizes/font_size = 30
+text = "Dapur"
+
+[node name="Label5" type="Label" parent="CanvasLayer" unique_id=314913270]
+offset_left = 477.0
+offset_top = 95.0
+offset_right = 666.0
+offset_bottom = 164.0
+theme_override_colors/font_color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+theme_override_font_sizes/font_size = 30
+text = "Ruangan lain"
+
+[node name="Keluar" type="Button" parent="CanvasLayer" unique_id=2022563500]
+offset_left = 373.0
+offset_top = 129.0
+offset_right = 753.0
+offset_bottom = 706.0
+icon = ExtResource("2_4d3xr")
+flat = true
+
+[connection signal="pressed" from="CanvasLayer/ToiletBtn" to="." method="_on_toilet_btn_pressed"]
+[connection signal="pressed" from="CanvasLayer/DapurBtn" to="." method="_on_dapur_btn_pressed"]
+[connection signal="pressed" from="CanvasLayer/Keluar" to="." method="_on_keluar_pressed"]

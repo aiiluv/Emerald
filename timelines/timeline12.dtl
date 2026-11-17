@@ -1,12 +1,19 @@
-[background fade="0.0"]
+[background arg="res://assets/bg/Frame 5.png" fade="0.0"]
 Kamu melihat ke langit biru
+[background arg="res://assets/story/image 53.png" fade="0.0"]
 Untuk Prita dan setiap anak yang mungkin memiliki kisah serupa...
 Aku harap kalian tahu bahwa impian kalian berarti.
+[background arg="res://assets/story/image 54.png" fade="0.0"]
 Kalian lebih dari sekadar pekerjaan yang kalian lakukan.
+[background arg="res://assets/story/image 57.png" fade="0.0"]
 Kalian lebih dari tanggung jawab yang dibebankan kepada kalian.
+[background arg="res://assets/story/image 55.png" fade="0.0"]
 Kalian berhak untuk belajar, bermain, beristirahat, dan tumbuh.
 Dan yang terpenting...
+[background arg="res://assets/story/image 58.png" fade="0.0"]
 Kalian juga berhak memiliki masa depan.
+[background arg="res://assets/story/image 56.png" fade="0.0"]
 Aku berharap suatu hari nanti, setiap anak bisa menentukan masa depannya sendiri.
 Bukan hanya karena mereka harus bertahan hidup...
 Tetapi karena mereka bebas untuk bermimpi.
+jump timeline13/

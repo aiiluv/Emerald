@@ -1,8 +1,12 @@
-[background fade="0.0"]
+[background arg="res://assets/story/8.png" fade="0.0"]
 Sekarang sudah larut malam, kamu tidur bersama adik kecilmu dikamar
 Beberapa saat kemudian, kamu terbangun karena merasa haus.
+[background arg="res://assets/story/9.png" fade="0.0"]
 prita: Aduh, haus sekali...
+[background arg="res://assets/story/10.png" fade="0.0"]
 kamu perlahan bangkit dari tempat tidur agar tidak membangunkan adikmu.
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita center
 Saat melewati ruang tengah, kamu  mendengar suara kedua orang tuamu.
 mother: Kita tidak bisa terus menghindarinya. Utangnya semakin bertambah.
 father: Ayah tahu. Ayah sedang memikirkan jalan keluarnya.
@@ -10,6 +14,8 @@ mother: Ibu sudah memikirkan sesuatu. Bagaimana kalau Ibu menjadi pembantu di lu
 father: Luar negeri? Kamu serius?
 mother: Gajinya lebih besar. Setidaknya Ibu bisa mengirim uang setiap bulan.
 father: Tapi bagaimana dengan anak-anak?
+[clear time="1.0"]
+[background arg="res://assets/story/11.png" fade="0.0"]
 Suasana hening sejenak.
 father: Ayah mungkin bisa mencari pekerjaan di luar pulau. Katanya ada lowongan dengan gaji yang lebih baik di sana.
 mother: Jadi... kita berdua akan pergi?
@@ -31,8 +37,10 @@ Suasana kembali hening.
 prita: Apa aku harus berhenti sekolah?
 kamu berdiri di balik pintu. Tanganmu perlahan mengepal.
 kamu teringat perkataan adikmu sore tadi.
+[background arg="res://assets/story/2.png" fade="0.0"]
 "Aku mau Ibu dan Ayah bahagia."
 Setelah beberapa saat, kamu memberanikan diri melangkah ke depan.
+[background arg="res://assets/story/11.png" fade="0.0"]
 prita: ...Aku akan melakukannya.
 father: Sejak kapan kamu di situ?!
 prita: Aku... aku mendengar semuanya.

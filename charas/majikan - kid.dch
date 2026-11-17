@@ -10,12 +10,22 @@
 "style": "",
 "suffix": ""
 },
-&"default_portrait": "",
+&"default_portrait": "New portrait",
 &"description": "",
-&"display_name": "Majikan Kid",
+&"display_name": "Arunia",
 &"mirror": false,
 &"nicknames": [""],
-&"offset": Vector2(0, 0),
-&"portraits": {},
-&"scale": 1.0
+&"offset": Vector2(-400, 0),
+&"portraits": {
+"New portrait": {
+"export_overrides": {
+"image": "\"res://assets/chara/anak majikan.png\""
+},
+"mirror": true,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 0.6
 }

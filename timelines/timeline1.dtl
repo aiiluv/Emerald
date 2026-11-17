@@ -1,7 +1,7 @@
-audio music "res://assets/sounds/story1.mp3"
-[background fade="0.0"]
+[background arg="res://assets/story/1.png" fade="0.0"]
 Matahari sore perlahan tenggelam, menandakan waktu sekolah berakhir. Kamu dan adikmu berjalan pulang setelah kegiatan belajar mengajar selesai.
 Di tangan adikmu, terdapat sebuah batu kecil berwarna hijau yang ia temukan di jalan.
+[background arg="res://assets/story/2.png" fade="0.0"]
 "prita lil bro": Kak!
 prita: Hmm?
 "prita lil bro": Kakak tahu Emerald itu apa?
@@ -10,15 +10,18 @@ prita: Emerald? Bukannya itu nama batu permata?
 prita: Betul. Emerald itu batu permata yang berwarna hijau. Kalau dalam bahasa Indonesia, namanya zamrud.
 "prita lil bro": Aku baca di buku kemarin, katanya Emerald punya arti harapan dan awal yang baru!
 prita: Oh yaa?
+[background arg="res://assets/story/1.png" fade="0.0"]
 "prita lil bro": Berarti kalau punya Emerald, keinginan kita bisa terkabul?
 prita: Nggak juga. Tapi banyak orang menganggap Emerald sebagai simbol harapan, pertumbuhan, dan kehidupan baru.
 "prita lil bro": Pertumbuhan? Maksudnya tumbuh jadi tinggi?
 prita: Hahaha, bisa juga. Tapi bukan cuma itu. Tumbuh menjadi seseorang yang lebih baik, belajar hal baru, dan punya kesempatan untuk memulai lagi.
+[background arg="res://assets/story/2.png" fade="0.0"]
 "prita lil bro": Kalau begitu, aku mau punya Emerald!
 prita: Buat apa?
 "prita lil bro": Hmm... Aku mau minta Ibu dan Ayah bahagia. Terus, aku mau kita punya rumah besar!
 prita: Banyak sekali yaa
 "prita lil bro": Kakak sendiri mau minta apa?
 prita: .... Aku cuma ingin semuanya menjadi lebih baik.
+[background arg="res://assets/story/3.png" fade="0.0"]
 Kalian berdua kembali berjalan menyusuri jalan kecil menuju rumah.
 jump timeline2/

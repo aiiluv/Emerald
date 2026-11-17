@@ -1,9 +1,14 @@
-[background fade="0.0"]
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita (normal) center
 Hari-hari berlalu. Kamu mulai terbiasa dengan pekerjaanmu. Meski terkadang melelahkan, keluarga tersebut memperlakukanmu dengan baik.
 Tapi pekerjaan tetap terasa melelahkan..
+[background arg="res://assets/bg/kitchen.png" fade="0.0"]
 Kamu harus memasak makanan sedari pagi
+[background arg="res://assets/bg/bathroom.png" fade="0.0"]
 mencuci pakaian - pakaian
+[background arg="res://assets/bg/house.png" fade="0.0"]
 membersihkan halaman rumah dan merawatnya
+[background arg="res://assets/bg/bedroom paper.png" fade="0.0"]
 juga membersihkan dalam rumah seperti menyapu, mengelap meja dan pel.
 semua kamu kerjakan sejak dini hari hingga malam, baru bisa beristirahat
 jump timeline6/

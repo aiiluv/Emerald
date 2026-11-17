@@ -1,9 +1,32 @@
 [gd_scene format=3 uid="uid://d038doiiete5r"]
 
 [ext_resource type="Texture2D" uid="uid://ch734avjuoh6" path="res://assets/bg/bathroom paper.png" id="1_cylqa"]
+[ext_resource type="Script" uid="uid://dbqrm4ehm8iei" path="res://scripts/bathroom.gd" id="1_qw4cg"]
 [ext_resource type="Texture2D" uid="uid://cru0d8v46kdhq" path="res://assets/bg/door paper.png" id="2_min45"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="3_c2uc6"]
+[ext_resource type="Script" uid="uid://2sophswq8po0" path="res://scripts/toilet_door.gd" id="3_rii0r"]
+[ext_resource type="Texture2D" uid="uid://c6nl1qkgrc8u" path="res://assets/game item paper/laundry paper.png" id="6_p2h0s"]
+[ext_resource type="Texture2D" uid="uid://c48ch1boc5cnu" path="res://assets/game item paper/washing machine paper.png" id="7_g8grs"]
+[ext_resource type="Script" uid="uid://c5gj6r4rab5h" path="res://scripts/washing_machine.gd" id="8_p2h0s"]
+[ext_resource type="Texture2D" uid="uid://cgs36e7bsy16h" path="res://assets/game item paper/pants paper.png" id="9_61gyx"]
+[ext_resource type="Texture2D" uid="uid://dywmls6kkmvni" path="res://assets/game item paper/shirt paper.png" id="10_kacie"]
+[ext_resource type="Script" uid="uid://bxafjp4gi02ml" path="res://true-scenes/denah rumah/baju_drag.gd" id="10_kue6d"]
+[ext_resource type="Texture2D" uid="uid://c1qvr8f2wq4yp" path="res://assets/game item paper/skirt paper.png" id="11_kue6d"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8kcva"]
+size = Vector2(176, 287.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_61gyx"]
+size = Vector2(182.5, 172.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kacie"]
+size = Vector2(150.00012, 195)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kue6d"]
+size = Vector2(210, 172.49991)
 
 [node name="Bathroom" type="Node2D" unique_id=1239654941]
+script = ExtResource("1_qw4cg")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1828317894]
 
@@ -18,12 +41,13 @@ grow_vertical = 2
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 26.0
-offset_top = 8.0
-offset_right = -102.0
-offset_bottom = -2.0
+offset_left = 47.00006
+offset_top = -8.999992
+offset_right = 1071.0
+offset_bottom = 629.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_cylqa")
 
 [node name="ToiletDoor" type="Button" parent="CanvasLayer" unique_id=300310468]
@@ -42,3 +66,76 @@ scale = Vector2(0.8, 0.8)
 theme_override_font_sizes/font_size = 40
 icon = ExtResource("2_min45")
 flat = true
+script = ExtResource("3_rii0r")
+
+[node name="TaskHud" parent="CanvasLayer" unique_id=1690497416 instance=ExtResource("3_c2uc6")]
+
+[node name="LaundryPaper" type="Button" parent="CanvasLayer" unique_id=985177095]
+offset_left = 596.0
+offset_top = 379.0
+offset_right = 811.0
+offset_bottom = 517.0
+icon = ExtResource("6_p2h0s")
+flat = true
+
+[node name="washing machine" type="Area2D" parent="CanvasLayer" unique_id=1976016758]
+visibility_layer = 9
+z_index = 40
+position = Vector2(300, 382)
+script = ExtResource("8_p2h0s")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/washing machine" unique_id=79186261]
+position = Vector2(-1, 3.5)
+texture = ExtResource("7_g8grs")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/washing machine" unique_id=1222730609]
+position = Vector2(0, -3.25)
+shape = SubResource("RectangleShape2D_8kcva")
+
+[node name="PantsPaper" type="Area2D" parent="CanvasLayer" unique_id=1484064556]
+visibility_layer = 9
+z_index = 40
+position = Vector2(466, 336)
+scale = Vector2(0.4, 0.4)
+script = ExtResource("10_kue6d")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/PantsPaper" unique_id=1454783346]
+texture = ExtResource("9_61gyx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/PantsPaper" unique_id=2086634927]
+position = Vector2(-13.75, 3.75)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_61gyx")
+
+[node name="ShirtPaper" type="Area2D" parent="CanvasLayer" unique_id=354200580]
+visibility_layer = 9
+z_index = 40
+position = Vector2(634, 340)
+scale = Vector2(0.4, 0.4)
+script = ExtResource("10_kue6d")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/ShirtPaper" unique_id=20969635]
+texture = ExtResource("10_kacie")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/ShirtPaper" unique_id=428857832]
+position = Vector2(2.5, 2.5)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_kacie")
+
+[node name="SkirtPaper" type="Area2D" parent="CanvasLayer" unique_id=1897408607]
+visibility_layer = 9
+z_index = 40
+position = Vector2(547.99994, 393)
+scale = Vector2(0.4, 0.4)
+script = ExtResource("10_kue6d")
+
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer/SkirtPaper" unique_id=789337619]
+texture = ExtResource("11_kue6d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CanvasLayer/SkirtPaper" unique_id=428615733]
+position = Vector2(10, -1.2501831)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_kue6d")
+
+[connection signal="pressed" from="CanvasLayer/ToiletDoor" to="CanvasLayer/ToiletDoor" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/LaundryPaper" to="." method="_on_laundry_paper_pressed"]

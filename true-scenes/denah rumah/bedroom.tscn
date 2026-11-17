@@ -1,12 +1,18 @@
 [gd_scene format=3 uid="uid://coghaxw7i5cj0"]
 
 [ext_resource type="Texture2D" uid="uid://nfxpsam7n5w6" path="res://assets/bg/bedroom paper.png" id="1_68vmf"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="1_eobt2"]
 [ext_resource type="Texture2D" uid="uid://kgqsf5a3ws4f" path="res://assets/bg/ground paper.png" id="2_eobt2"]
 [ext_resource type="Texture2D" uid="uid://cru0d8v46kdhq" path="res://assets/bg/door paper.png" id="3_0we53"]
+[ext_resource type="Script" uid="uid://b0nkbf2kkf6xv" path="res://scripts/bedroom_door.gd" id="5_0we53"]
+[ext_resource type="PackedScene" uid="uid://dbr3xmupvpw3l" path="res://true-scenes/objects/Sapu.tscn" id="6_kd0am"]
+[ext_resource type="Script" uid="uid://efnxc1ftx7cx" path="res://scripts/sapu_kamar.gd" id="7_cd8kf"]
 
 [node name="Bedroom" type="Node2D" unique_id=678364047]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=611636022]
+
+[node name="TaskHud" parent="CanvasLayer" unique_id=1690497416 instance=ExtResource("1_eobt2")]
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=338258240]
 anchors_preset = 15
@@ -40,3 +46,11 @@ scale = Vector2(0.9, 0.9)
 theme_override_font_sizes/font_size = 40
 icon = ExtResource("3_0we53")
 flat = true
+script = ExtResource("5_0we53")
+
+[node name="Sapu" parent="CanvasLayer" unique_id=1011079100 instance=ExtResource("6_kd0am")]
+position = Vector2(752, 467)
+scale = Vector2(0.7, 0.7)
+script = ExtResource("7_cd8kf")
+
+[connection signal="pressed" from="CanvasLayer/BedroomDoor" to="CanvasLayer/BedroomDoor" method="_on_pressed"]

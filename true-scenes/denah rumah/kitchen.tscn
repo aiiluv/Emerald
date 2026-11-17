@@ -1,7 +1,10 @@
 [gd_scene format=3 uid="uid://b5xq6lbpy7pv0"]
 
 [ext_resource type="Texture2D" uid="uid://br6c04u1fgvu8" path="res://assets/bg/kitchen paper.png" id="1_kklgj"]
+[ext_resource type="Script" uid="uid://bgo7vsj77mdjm" path="res://scripts/kitchen_wastafel.gd" id="2_85cw4"]
 [ext_resource type="Texture2D" uid="uid://cru0d8v46kdhq" path="res://assets/bg/door paper.png" id="2_u0kwy"]
+[ext_resource type="Script" uid="uid://duq63tq3gal1y" path="res://scripts/kitchen_door.gd" id="3_u0kwy"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="4_lrulc"]
 
 [node name="Kitchen" type="Node2D" unique_id=1236402282]
 
@@ -14,7 +17,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextureRect" type="Button" parent="CanvasLayer" unique_id=1284509954]
+[node name="Kitchen Wastafel" type="Button" parent="CanvasLayer" unique_id=1284509954]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -27,6 +30,7 @@ grow_vertical = 2
 scale = Vector2(0.9, 0.9)
 icon = ExtResource("1_kklgj")
 flat = true
+script = ExtResource("2_85cw4")
 
 [node name="KitchenDoor" type="Button" parent="CanvasLayer" unique_id=1595746509]
 offset_left = 854.0
@@ -37,3 +41,9 @@ scale = Vector2(0.7, 0.7)
 theme_override_font_sizes/font_size = 40
 icon = ExtResource("2_u0kwy")
 flat = true
+script = ExtResource("3_u0kwy")
+
+[node name="TaskHud" parent="CanvasLayer" unique_id=1690497416 instance=ExtResource("4_lrulc")]
+
+[connection signal="pressed" from="CanvasLayer/Kitchen Wastafel" to="CanvasLayer/Kitchen Wastafel" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/KitchenDoor" to="CanvasLayer/KitchenDoor" method="_on_pressed"]

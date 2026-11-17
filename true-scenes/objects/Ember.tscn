@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cnsmtjgu4e4gf"]
+
+[ext_resource type="Texture2D" uid="uid://d2u51scgj6yl6" path="res://assets/game item paper/ember paper.png" id="1_ancow"]
+[ext_resource type="Script" uid="uid://qmnhp02f1nyg" path="res://scripts/ember.gd" id="1_d00na"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d00na"]
+size = Vector2(173.07153, 188.003)
+
+[node name="Ember" type="Area2D" unique_id=1011079100]
+script = ExtResource("1_d00na")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=858422848]
+texture = ExtResource("1_ancow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1563434042]
+position = Vector2(-6.460723, 8.998253)
+rotation = -3.7372112e-05
+shape = SubResource("RectangleShape2D_d00na")

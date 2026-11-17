@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://45dhx4na3pd3"]
+
+[ext_resource type="Script" uid="uid://cbs1hxetsmio" path="res://scripts/denah.gd" id="1_6jyqx"]
+[ext_resource type="Texture2D" uid="uid://d0svcx25whow6" path="res://assets/bg/paper Bg.png" id="1_inf2e"]
+[ext_resource type="Texture2D" uid="uid://cru0d8v46kdhq" path="res://assets/bg/door paper.png" id="2_cygg3"]
+[ext_resource type="PackedScene" uid="uid://b6lkfenmpsgox" path="res://true-scenes/UI/TaskHUD.tscn" id="3_8sg0u"]
+
+[node name="Denah" type="Control" unique_id=1990591341]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6jyqx")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=689920987]
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=387845713]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_inf2e")
+
+[node name="TaskHud" parent="CanvasLayer" unique_id=1690497416 instance=ExtResource("3_8sg0u")]
+
+[node name="PindahBtn" type="Button" parent="CanvasLayer" unique_id=562777074]
+offset_left = -46.0
+offset_top = 107.0
+offset_right = 334.0
+offset_bottom = 684.0
+icon = ExtResource("2_cygg3")
+flat = true
+
+[node name="Keluar" type="Button" parent="CanvasLayer" unique_id=1465046509]
+offset_left = 368.0
+offset_top = 111.0
+offset_right = 748.0
+offset_bottom = 688.0
+icon = ExtResource("2_cygg3")
+flat = true
+
+[node name="KamarBtn" type="Button" parent="CanvasLayer" unique_id=297357611]
+offset_left = 787.0
+offset_top = 105.0
+offset_right = 1167.0
+offset_bottom = 682.0
+icon = ExtResource("2_cygg3")
+flat = true
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=368820813]
+offset_left = 942.0
+offset_top = 78.0
+offset_right = 1038.0
+offset_bottom = 147.0
+theme_override_colors/font_color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+theme_override_font_sizes/font_size = 30
+text = "Kamar"
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=302152902]
+offset_left = 515.0
+offset_top = 88.0
+offset_right = 609.0
+offset_bottom = 157.0
+theme_override_colors/font_color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+theme_override_font_sizes/font_size = 30
+text = "Keluar"
+
+[node name="Label3" type="Label" parent="CanvasLayer" unique_id=1946808514]
+offset_left = 40.0
+offset_top = 82.0
+offset_right = 229.0
+offset_bottom = 151.0
+theme_override_colors/font_color = Color(0.056291588, 0.056291603, 0.056291595, 1)
+theme_override_font_sizes/font_size = 30
+text = "Ruangan lain"
+
+[connection signal="pressed" from="CanvasLayer/PindahBtn" to="." method="_on_pindah_btn_pressed"]
+[connection signal="pressed" from="CanvasLayer/Keluar" to="." method="_on_keluar_pressed"]
+[connection signal="pressed" from="CanvasLayer/KamarBtn" to="." method="_on_kamar_btn_pressed"]

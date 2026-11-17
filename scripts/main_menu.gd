@@ -9,11 +9,11 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
-func _on_btn_play_pressed() -> void:
-	pass # Replace with function body.
+func _on_btn_play_pressed() -> void: #ini jadinya title aja
+	pass
 
-func _on_btn_load_pressed() -> void:
-	get_tree().change_scene_to_file("res://true-scenes/load.tscn")
+func _on_btn_load_pressed() -> void: #ini jadinya btn play
+	get_tree().change_scene_to_file("res://true-scenes/main.tscn")
 
 func _on_btn_info_pressed() -> void:
 	get_tree().change_scene_to_file("res://true-scenes/info.tscn")
