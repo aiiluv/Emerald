@@ -4,8 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://d0svcx25whow6" path="res://assets/bg/paper Bg.png" id="2_52d7w"]
 [ext_resource type="Texture2D" uid="uid://clsr64doyyvpx" path="res://assets/game item paper/soap paper.png" id="3_lh3ng"]
 [ext_resource type="Script" uid="uid://36egqfrcbeep" path="res://scripts/btn_load.gd" id="4_dmg8d"]
+[ext_resource type="Texture2D" uid="uid://diuboptdr04s3" path="res://assets/bg/tree paper.png" id="4_qlvl6"]
 [ext_resource type="Script" uid="uid://cyg1vpmlj2mbd" path="res://scripts/btn_load_eng.gd" id="5_7bs8w"]
 [ext_resource type="Texture2D" uid="uid://dnltraq3xdhxp" path="res://assets/btn/Emerald.png" id="5_dmg8d"]
+[ext_resource type="FontFile" uid="uid://cc4xli25271fd" path="res://addons/dialogic/Example Assets/Fonts/Roboto-Bold.ttf" id="5_trms8"]
 [ext_resource type="Script" uid="uid://bnb0sn0jvl2ca" path="res://scripts/btn_play.gd" id="8_7bs8w"]
 
 [node name="Main menu" type="Control" unique_id=1851365339]
@@ -27,29 +29,57 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_52d7w")
 
+[node name="Sprite2D" type="Sprite2D" parent="CanvasLayer" unique_id=159639339]
+position = Vector2(324.8718, 303.58496)
+scale = Vector2(1.129514, 0.9752885)
+texture = ExtResource("4_qlvl6")
+
 [node name="btnLoad-indo" type="Button" parent="CanvasLayer" unique_id=1123695564]
-offset_left = 133.0
-offset_top = 322.0
-offset_right = 442.0
-offset_bottom = 554.0
+offset_left = 780.0
+offset_top = 424.0
+offset_right = 1089.0
+offset_bottom = 656.0
 icon = ExtResource("3_lh3ng")
 flat = true
 script = ExtResource("4_dmg8d")
 
+[node name="Label" type="Label" parent="CanvasLayer/btnLoad-indo" unique_id=473050543]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 59.0
+offset_right = 232.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.18000486, 0.18000486, 0.18000486, 1)
+theme_override_fonts/font = ExtResource("5_trms8")
+theme_override_font_sizes/font_size = 32
+text = "Indonesia"
+
 [node name="btnLoad-eng" type="Button" parent="CanvasLayer" unique_id=675149207]
-offset_left = 691.0
-offset_top = 320.0
-offset_right = 1000.0
-offset_bottom = 552.0
+offset_left = 782.0
+offset_top = 188.0
+offset_right = 1091.0
+offset_bottom = 420.0
 icon = ExtResource("3_lh3ng")
 flat = true
 script = ExtResource("5_7bs8w")
 
+[node name="Label" type="Label" parent="CanvasLayer/btnLoad-eng" unique_id=1751873654]
+layout_mode = 0
+offset_left = 81.0
+offset_top = 59.0
+offset_right = 232.0
+offset_bottom = 104.0
+theme_override_colors/font_color = Color(0.18000486, 0.18000486, 0.18000486, 1)
+theme_override_fonts/font = ExtResource("5_trms8")
+theme_override_font_sizes/font_size = 32
+text = "English"
+horizontal_alignment = 1
+
 [node name="btnPlay" type="Button" parent="CanvasLayer" unique_id=1992195358]
-offset_left = 358.0
-offset_top = 66.0
-offset_right = 972.0
-offset_bottom = 352.0
+offset_left = 264.0
+offset_top = 127.99999
+offset_right = 878.0
+offset_bottom = 414.0
 scale = Vector2(0.8, 0.8)
 icon = ExtResource("5_dmg8d")
 flat = true
