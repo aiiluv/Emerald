@@ -1,0 +1,15 @@
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+One afternoon, you are busy tidying up the living room.
+join "majikan - kid" center
+"majikan - kid": Hellooo!
+prita: Hm?
+Arunia holds out two cartons of milk and some snacks.
+prita: Huh? Why are there two?
+"majikan - kid":  One is for you!
+prita: But... you only need one, right?
+"majikan - kid": The other one's for you!
+prita: For me?
+You hesitate to take them. But seeing how enthusiastically Arunia offers them to you, you don't have the heart to refuse.
+prita: Thank you...
+[clear time="1.0"]
+jump timelines-eng/timeline7/

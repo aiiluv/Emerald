@@ -1,0 +1,41 @@
+[background arg="res://assets/bg/school.png" fade="0.0"]
+join prita (normal) center
+When you arrive at the school, you notice something unusual.
+The schoolyard is filled with colorful decorations. There are various game booths, performances, and many other exciting activities.
+prita: I wonder what's going on today?
+Suddenly, Arunia spots you from a distance.
+join "majikan - kid" center
+"majikan - kid": You came!
+prita: Here, you forgot your lunchbox.
+"majikan - kid": Oh my gosh! Thank you!
+prita: What's happening here today?
+"majikan - kid": It's Children's Day Festival! There are lots of booths and games! Come on, follow me!
+[clear time="1.0"]
+[background arg="res://assets/bg/image 52.png" fade="0.0"]
+Arunia takes you on a walk around the schoolyard.
+Among all the different booths, your attention is drawn to one with a green banner.
+[clear time="1.0"]
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita (normal) center
+prita: What's this booth about?
+join "majikan - kid" center
+"majikan - kid": It looks like it's about children's rights! Let's check it out!
+Hello! Welcome! Have you ever heard about children's rights?
+"prita lil bro": Hello! Welcome! Have you ever heard about children's rights?
+"majikan - kid": I've heard a little about them!
+relawan: That's great! Did you know that some children still can't go to school because they have to work?
+"majikan - kid": ah....
+relawan: Some of them work in other people's homes. They clean houses, cook, look after children, and do various household chores.
+You begin to pay attention to the posters displayed around the booth.
+relawan: They are often referred to as child domestic workers.
+[clear time="1.0"]
+[background arg="res://assets/story/11.png" fade="0.0"]
+prita: ...Child domestic workers?
+relawan: That's right. Some of them have to work long hours, lose the opportunity to get an education, and don't even have enough time to rest or play.
+You fall silent...
+relawan: Have you ever heard of Prita's story?
+prita: Who's Prita?
+relawan: Prita represents children who experience the struggles of child domestic work. Stories like hers remind us that many children are still losing parts of their childhood because they have to work.
+relawan: Helping your family can be a good thing. However, no child should have to sacrifice their education, safety, or childhood because of financial difficulties.
+relawan: Every child deserves protection. They have the right to learn, play, rest, and grow up in a safe and healthy environment.
+jump timelines-eng/timeline11/

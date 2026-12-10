@@ -1,0 +1,14 @@
+[background arg="res://assets/bg/image 51.png" fade="0.0"]
+One afternoon, you are cleaning the house with Arunia.
+By now, the two of you have grown much closer. It's not unusual for Arunia to strike up a casual conversation while you're working.
+"majikan - kid": What's your favorite subject at school?
+prita: Hmm... I used to like Science.
+"majikan - kid": Used to?
+prita: It's been quite a while since I last got to study like I used to.
+"majikan - kid": ooh...
+Arunia falls silent for a moment, realizing what you mean.
+[background arg="res://assets/bg/image 49.png" fade="0.0"]
+"majikan - kid": Then you can borrow my schoolbooks whenever you want!
+prita:  You've already lent me so many books.
+"majikan - kid": That's okay! I still have plenty!
+jump timelines-eng/timeline9/

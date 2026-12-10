@@ -1,0 +1,13 @@
+[background arg="res://assets/bg/kitchen.png" fade="0.0"]
+join prita (normal) center
+You are cooking in the kitchen when Arunia rushes past you.
+join "majikan - kid" center
+"majikan - kid": Mom! I'm leaving now!
+join "majikan - mother" center
+"majikan - mother": Wait! Don't forget your lunchbox!
+But Arunia has already left before you can stop her.
+[clear time="1.0"]
+[background arg="res://assets/bg/image 41.png" fade="0.0"]
+prita: She forgot to take it...
+You pick up the lunchbox and decide to bring it to her school.
+jump timelines-eng/timeline10/

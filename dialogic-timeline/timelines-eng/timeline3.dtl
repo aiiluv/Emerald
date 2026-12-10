@@ -32,7 +32,7 @@ mother: Cleaning, helping with household chores, maybe even looking after her ch
 father: Wait. Are you suggesting we make our child work?
 mother: That's not what I mean. Just temporarily, until things get better.
 father: They're still a child! They should be going to school, studying, and playing. Not working for someone else!
-mother:  I KNOW! I don't want this either!
+mother: I KNOW! I don't want this either!
 The room falls silent once again.
 prita: Do I have to quit school?
 You stand quietly behind the door, your hands slowly clenching into fists.
@@ -42,18 +42,18 @@ You remember what your little sibling said earlier that afternoon.
 After a moment, you gather your courage and step forward.
 [background arg="res://assets/story/11.png" fade="0.0"]
 prita: ...I'll do it.
-father:  How long have you been standing there?!
+father: How long have you been standing there?!
 prita: I... I heard everything.
 father: Sweetheart, you shouldn't have to worry about things like this.
 mother: Listen to your father. You don't have to do anything. We'll find another way.
 prita: But you and Mom don't even know how we're going to pay all the debts, right?
 prita: I can help. If working at Mom's friend's house can make things better for us... then I want to do it.
 father: No, sweetheart. Your education is far more important. I don't want you to sacrifice your schooling.
-prita:  I know, Dad...
-prita:  But I don't want both of you to keep struggling because of this.
-mother:  Sweetheart...
+prita: I know, Dad...
+prita: But I don't want both of you to keep struggling because of this.
+mother: Sweetheart...
 father: You're not a burden to us. Never think that way.
 prita: Then... please let me help.
 Your parents exchange glances. Neither of them knows what to say.
 Meanwhile, your little sibling remains fast asleep, unaware of everything happening that night.
-jump timeline4/
+jump timelines-eng/timeline4/

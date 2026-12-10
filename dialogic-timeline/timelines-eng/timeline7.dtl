@@ -1,0 +1,19 @@
+[background arg="res://assets/bg/image 48.png" fade="0.0"]
+After that, Arunia keeps trying to get closer to you.
+[background arg="res://assets/bg/image 46.png" fade="0.0"]
+Little by little, she starts sharing small things with you, such as books, food, drinks, and other little gifts.
+[background arg="res://assets/bg/image 49.png" fade="0.0"]
+One day, you are browsing through the collection of books in the reading room.
+[background arg="res://assets/bg/image 50.png" fade="0.0"]
+"majikan - kid": Do you like reading?
+[clear time="1.0"]
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita center
+join "majikan - kid" center
+"majikan - kid": I used to...
+"majikan - kid": Then you can borrow one of my books!
+prita: Really?
+"majikan - kid": Of course! You can read it whenever you want. There's no need to rush to return it.
+prita: Thank you so much!
+[clear time="1.0"]
+jump timelines-eng/timeline8/

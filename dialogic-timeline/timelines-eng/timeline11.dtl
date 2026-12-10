@@ -1,0 +1,21 @@
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita (normal) center
+Arunia notices that you've become unusually quiet.
+join "majikan - kid" center
+"majikan - kid": Hey? Are you okay?
+prita: Yeah, I'm fine.
+"majikan - kid": But you look like something's bothering you.
+[clear time="1.0"]
+[background arg="res://assets/story/image 46 (1).png" fade="0.0"]
+prita: Hey... Have you ever felt lucky to be able to go to school?
+prita: You get to learn so many things, meet new friends, read books, and play with them.
+[background arg="res://assets/bg/image 49.png" fade="0.0"]
+"majikan - kid": You know, you can still borrow my books whenever you want...
+[background arg="res://assets/bg/image 44.png" fade="0.0"]
+prita: You've already lent me so many.
+"majikan - kid":  Then I'll lend you even more!
+[background arg="res://assets/bg/image 50.png" fade="0.0"]
+You smile.
+You realize something that you had almost forgotten all this time.
+You're a child, too. Someone who deserves to have a childhood.
+jump timelines-eng/timeline12/

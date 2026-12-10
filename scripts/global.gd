@@ -1,6 +1,7 @@
 extends Node
 
 var mulai_game: bool = false
+var bahasa = "id"
 
 #menyimpan scene aktif
 var current_scene_path: String = "res://true-scenes/main.tscn"

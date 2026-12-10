@@ -1,0 +1,20 @@
+[background arg="res://assets/bg/Frame 5.png" fade="0.0"]
+You gaze up at the blue sky.
+[background arg="res://assets/story/image 53.png" fade="0.0"]
+To Prita, and every child who might have a similar story...
+I hope you know that your dreams matter.
+[background arg="res://assets/story/image 54.png" fade="0.0"]
+You are more than just the work you do.
+[background arg="res://assets/story/image 57.png" fade="0.0"]
+You are more than the responsibilities placed upon your shoulders.
+[background arg="res://assets/story/image 55.png" fade="0.0"]
+You deserve to learn, play, rest, and grow.
+And most importantly...
+[background arg="res://assets/story/image 58.png" fade="0.0"]
+You deserve to have a future of your own.
+[background arg="res://assets/story/image 56.png" fade="0.0"]
+I hope that someday, every child will be able to choose their own future.
+Not simply because they have to survive...
+But because they are free to dream.
+[signal arg="game_selesai"]
+[end_timeline]

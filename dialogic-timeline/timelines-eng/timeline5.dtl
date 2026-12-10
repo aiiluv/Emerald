@@ -1,0 +1,15 @@
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita (normal) center
+Days go by. You slowly get used to your new routine. Although it's exhausting at times, the family treats you kindly.
+Still, the work is never easy...
+[background arg="res://assets/bg/kitchen.png" fade="0.0"]
+You have to prepare meals early in the morning.
+[background arg="res://assets/bg/bathroom.png" fade="0.0"]
+Wash piles of laundry.
+[background arg="res://assets/bg/house.png" fade="0.0"]
+Clean the yard and take care of the plants.
+[background arg="res://assets/bg/bedroom paper.png" fade="0.0"]
+And keep the entire house tidy by sweeping the floors, wiping the tables, and mopping.
+You do all of this from the early hours of the morning until late at night.
+Only then can you finally get some rest.
+jump timelines-eng/timeline6/

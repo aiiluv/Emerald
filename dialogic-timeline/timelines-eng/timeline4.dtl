@@ -1,0 +1,21 @@
+[background arg="res://assets/bg/house.png" fade="0.0"]
+join prita center
+A few days later, you begin helping out at your mother's friend's house.
+The family is quite well-off, and they have a child around your age.
+join "majikan - mother" center
+"majikan - mother": Oh, you're finally here! Your mother has told me so much about you.
+prita (normal): Yes, Auntie. It's nice to meet you.
+"majikan - mother": There's no need to be so shy. Make yourself at home, alright?
+prita: Okay, Auntie. Thank you.
+Suddenly, someone appears from inside the house.
+join "majikan - kid" center
+"majikan - kid": Mom! Who's that?
+"majikan - mother": Starting today, they'll be helping us with some of the household chores.
+"majikan - kid":  Oh, hello!
+prita:  Hello...
+"majikan - kid": My name is Arunia. Nice to meet you! ^^
+"majikan - kid":  Let's play together whenever you have some free time, okay?
+You give a small nod.
+And just like that, your first day of work begins...
+[signal arg="mulai_game"]
+[end_timeline]
