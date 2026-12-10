@@ -1,0 +1,13 @@
+[background arg="res://assets/bg/kitchen.png" fade="0.0"]
+join prita (normal) center
+Kamu sedang memasak di dapur ketika Arunia lewat di sampingmu dengan terburu - buru
+join "majikan - kid" center
+"majikan - kid": Ibu! Aku berangkat dulu!
+join "majikan - mother" center
+"majikan - mother": Tunggu! Bekalmu jangan sampai tertinggal!
+Namun, Arunia sudah lebih dulu pergi.
+[clear time="1.0"]
+[background arg="res://assets/bg/image 41.png" fade="0.0"]
+prita: dia lupa membawanya..
+akhirnya kamu mengambil kotak bekal tersebut dan memutuskan untuk mengantarkannya ke sekolah.
+jump timeline10/

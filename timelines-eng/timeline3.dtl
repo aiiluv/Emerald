@@ -1,0 +1,59 @@
+[background arg="res://assets/story/8.png" fade="0.0"]
+It is already late at night. You are sleeping in the same room as your little sibling.
+A while later, you wake up feeling thirsty.
+[background arg="res://assets/story/9.png" fade="0.0"]
+prita: Ugh... I'm so thirsty...
+[background arg="res://assets/story/10.png" fade="0.0"]
+You slowly get out of bed, careful not to wake your sibling.
+[background arg="res://assets/bg/paper Bg.png" fade="0.0"]
+join prita center
+As you walk past the living room, you hear your parents talking.
+mother: We can't keep avoiding this. The debt keeps piling up.
+father: I know. I'm trying to figure something out.
+mother: I've been thinking... What if I work as a domestic helper overseas?
+father: Overseas? Are you serious?
+mother: The salary is better. At least I could send money home every month.
+father: But what about the children?
+[clear time="1.0"]
+[background arg="res://assets/story/11.png" fade="0.0"]
+A brief silence fills the room.
+father: Maybe I could look for work outside the island. I heard there's a job opening with better pay there.
+mother: So... we'd both be leaving?
+mother: But what about the children? We can't just leave them on their own.
+father: We could have our youngest stay at an orphanage.
+mother: And what about our eldest?
+Your father falls silent.
+mother: I actually have another idea.
+mother: Remember my friend who owns that big house?
+father: Which one?
+mother: The one who lives not too far from here. She once mentioned that she needed someone to help around the house.
+father: What do you mean?
+mother: Cleaning, helping with household chores, maybe even looking after her child. What if our eldest could help her?
+father: Wait. Are you suggesting we make our child work?
+mother: That's not what I mean. Just temporarily, until things get better.
+father: They're still a child! They should be going to school, studying, and playing. Not working for someone else!
+mother:  I KNOW! I don't want this either!
+The room falls silent once again.
+prita: Do I have to quit school?
+You stand quietly behind the door, your hands slowly clenching into fists.
+You remember what your little sibling said earlier that afternoon.
+[background arg="res://assets/story/2.png" fade="0.0"]
+"I want Mom and Dad to be happy."
+After a moment, you gather your courage and step forward.
+[background arg="res://assets/story/11.png" fade="0.0"]
+prita: ...I'll do it.
+father:  How long have you been standing there?!
+prita: I... I heard everything.
+father: Sweetheart, you shouldn't have to worry about things like this.
+mother: Listen to your father. You don't have to do anything. We'll find another way.
+prita: But you and Mom don't even know how we're going to pay all the debts, right?
+prita: I can help. If working at Mom's friend's house can make things better for us... then I want to do it.
+father: No, sweetheart. Your education is far more important. I don't want you to sacrifice your schooling.
+prita:  I know, Dad...
+prita:  But I don't want both of you to keep struggling because of this.
+mother:  Sweetheart...
+father: You're not a burden to us. Never think that way.
+prita: Then... please let me help.
+Your parents exchange glances. Neither of them knows what to say.
+Meanwhile, your little sibling remains fast asleep, unaware of everything happening that night.
+jump timeline4/

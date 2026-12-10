@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kl3gu6eii3in"
-path="res://.godot/imported/Emerald.icon.png-0e987592730f5f1f35a8709691bfa1fb.ctex"
+uid="uid://4y055ren16ce"
+path="res://.godot/imported/index.icon.png-86cfb60f248dbbcbb938966694a6fe5d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://html/Emerald.icon.png"
-dest_files=["res://.godot/imported/Emerald.icon.png-0e987592730f5f1f35a8709691bfa1fb.ctex"]
+source_file="res://html/index.icon.png"
+dest_files=["res://.godot/imported/index.icon.png-86cfb60f248dbbcbb938966694a6fe5d.ctex"]
 
 [params]
 

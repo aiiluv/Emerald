@@ -1,0 +1,15 @@
+[background arg="res://assets/story/4.png" fade="0.0"]
+Finally, the two of you arrive home.
+[background arg="res://assets/story/5.png" fade="0.0"]
+As you approach the house, you notice a man talking to your parents.
+[background arg="res://assets/story/6.png" fade="0.0"]
+I've given you enough time. Where's the money?
+[background arg="res://assets/story/5.png" fade="0.0"]
+father: Please, give us one more week. I'm trying my best to find the money.
+You said the same thing last week.
+mother: We're really trying. Please, understand our situation.
+[background arg="res://assets/story/7 fix.png" fade="0.0"]
+I can't keep waiting forever. And don't forget, you still have outstanding debts to pay.
+father: I'll pay you back. I promise.
+The man finally turns around and walks away from the house.
+jump timeline3/

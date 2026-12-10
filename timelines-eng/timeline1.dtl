@@ -1,0 +1,27 @@
+[background arg="res://assets/story/1.png" fade="0.0"]
+The afternoon sun slowly sinks below the horizon, marking the end of the school day. You and your younger sibling walk home together after finishing your lessons.
+In your sibling's hand is a small green stone they found along the way.
+[background arg="res://assets/story/2.png" fade="0.0"]
+"prita lil bro": Hey, sis!
+prita: Hmm?
+"prita lil bro": Do you know what an Emerald is?
+prita: Emerald? Isn't that a type of gemstone?
+"prita lil bro": Yeah! It's green, right?
+prita: That's right. An Emerald is a green gemstone. In Indonesian, we call it Zamrud.
+"prita lil bro": I read in a book yesterday that Emeralds symbolize hope and new beginnings!
+prita: Oh, really?
+[background arg="res://assets/story/1.png" fade="0.0"]
+"prita lil bro": Does that mean if we have an Emerald, our wishes will come true?
+prita: Not exactly. But many people see Emeralds as symbols of hope, growth, and new life.
+"prita lil bro": Growth? Does that mean growing taller?
+prita: Hahaha, that too, I guess. But it's not just about that. It's also about becoming a better person, learning new things, and getting the chance to start over.
+[background arg="res://assets/story/2.png" fade="0.0"]
+"prita lil bro": Then I want to have an Emerald!
+prita: What for?
+"prita lil bro": Hmm... I want Mom and Dad to be happy. And... I want us to have a big house!
+prita: That's quite a lot of wishes!
+"prita lil bro": What about you? What would you wish for?
+prita: .... I just want everything to get better.
+[background arg="res://assets/story/3.png" fade="0.0"]
+The two of you continue walking along the narrow road leading home.
+jump timelines-eng/timeline2/

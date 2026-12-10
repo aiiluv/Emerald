@@ -44,6 +44,7 @@ func kerjakan_sapu(room_name: String) -> void:
 func cek_semua_tugas_selesai() -> void:
 	if tugas_sapu_selesai and tugas_cuci_piring_selesai and tugas_cuci_baju_selesai:
 		print("Semua tugas selesai! Memulai dialog...")
+		get_tree().change_scene_to_file("res://true-scenes/main.tscn")
 		Dialogic.start("timeline5")
 
 func _ready() -> void:
