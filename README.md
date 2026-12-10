@@ -12,7 +12,7 @@ But there's something you haven't realized yet...
 You're a child, too.
 
 ## Inspiration
-EEmerald is a short narrative game created for National Children's Day! 
+Emerald is a short narrative game created for National Children's Day! 
 Raising awareness about child domestic workers and every child's right to a happy childhood.
 
 A lil Update : i made the english version!!
